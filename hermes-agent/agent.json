@@ -1,0 +1,18 @@
+{
+  "id": "hermes-agent",
+  "name": "Hermes Agent",
+  "version": "0.14.0",
+  "description": "Provider-agnostic AI agent with tools, skills, memory, and ACP editor integration",
+  "repository": "https://github.com/NousResearch/hermes-agent",
+  "website": "https://hermes-agent.nousresearch.com/docs",
+  "authors": [
+    "Nous Research"
+  ],
+  "license": "MIT",
+  "distribution": {
+    "uvx": {
+      "package": "hermes-agent[acp]==0.14.0",
+      "cmd": "hermes-acp"
+    }
+  }
+}
